@@ -1,0 +1,25 @@
+{
+    "node": "n8n-nodes-redis-extended.redisExtended",
+    "nodeVersion": "1.0",
+    "codexVersion": "1.0",
+    "categories": ["Development", "Data & Storage"],
+    "resources": {
+        "credentialDocumentation": [
+            {
+                "url": "https://docs.n8n.io/integrations/builtin/credentials/redis/"
+            }
+        ],
+        "primaryDocumentation": [
+            {
+                "url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.redis/"
+            }
+        ],
+        "generic": [
+            {
+                "label": "Extended Redis operations with HSET and HGET support",
+                "icon": "🔧",
+                "url": "https://redis.io/commands/"
+            }
+        ]
+    }
+}

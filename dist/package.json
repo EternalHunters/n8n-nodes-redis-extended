@@ -1,0 +1,56 @@
+{
+    "name": "n8n-nodes-redis-extended",
+    "version": "1.0.0",
+    "description": "Comprehensive Redis operations for n8n including key management, strings, hashes, lists, sets, and sorted sets",
+    "keywords": [
+        "n8n-community-node-package"
+    ],
+    "license": "MIT",
+    "homepage": "",
+    "author": {
+        "name": "EternalHunters",
+        "email": "jax8ixao@gmail.com"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/EternalHunters/n8n-nodes-redis-extended.git"
+    },
+    "engines": {
+        "node": ">=20.15"
+    },
+    "main": "index.js",
+    "scripts": {
+        "build": "npx rimraf dist && tsc && gulp build:icons",
+        "dev": "tsc --watch",
+        "format": "prettier nodes --write",
+        "lint": "eslint nodes package.json",
+        "lintfix": "eslint nodes package.json --fix",
+        "prepublishOnly": "npm run build && npm run lint -c .eslintrc.prepublish.js nodes package.json"
+    },
+    "files": [
+        "dist"
+    ],
+    "n8n": {
+        "n8nNodesApiVersion": 1,
+        "credentials": [],
+        "nodes": [
+            "dist/nodes/RedisExtended/RedisExtended.node.js"
+        ]
+    },
+    "devDependencies": {
+        "@types/lodash": "^4.17.20",
+        "@typescript-eslint/parser": "~8.32.0",
+        "eslint": "^8.57.0",
+        "eslint-plugin-n8n-nodes-base": "^1.16.3",
+        "gulp": "^5.0.0",
+        "prettier": "^3.5.3",
+        "typescript": "^5.8.2"
+    },
+    "peerDependencies": {
+        "n8n-workflow": "*"
+    },
+    "dependencies": {
+        "lodash": "^4.17.21",
+        "redis": "^5.8.1"
+    }
+}
